@@ -4,10 +4,10 @@
   "subscriptionID": "com.colorblack.adlayer.flex4beta.rules",
   "name": "Flex 4 Beta 全部规则",
   "publisher": "Colorblack-c",
-  "revision": 1,
-  "publishedAt": "2026-09-07T06:28:38Z",
-  "minimumClientVersion": "0.1.98",
-  "packageURL": "https://raw.githubusercontent.com/Colorblack-c/repo/81b924d97576d558fb55a1da1cccaae481547bb4/FlexScript/Flex4Beta-All-Rules.adlrules.json",
-  "packageSHA256": "c88ba5e7c4e11eaf01e711da288f2571277bb3127136b41ad1fd8a9491a47611",
-  "releaseNotes": "首次发布 GitHub 规则订阅，包含 41 个 App、106 条规则。"
+  "revision": 20261227,
+  "publishedAt": "2026-12-27T04:26:56Z",
+  "minimumClientVersion": "0.1.117",
+  "packageURL": "https://raw.githubusercontent.com/Colorblack-c/repo/9c8db02c5899aac78e7acb7e288e06aa570b258d/FlexScript/Flex4Beta-All-Rules.adlrules.json",
+  "packageSHA256": "7a5655b455e953b221e4b2542854a69c895e62cd5474b7b1bcd8f8ac93de4c00",
+  "releaseNotes": "2026-12-27 更新，包含 48 个 App、131 条规则。与上一版相比新增 30 条，移除 5 条。新增 App 需在订阅管理中批准。"
 }
