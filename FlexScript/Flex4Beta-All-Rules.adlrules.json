@@ -5,6 +5,85 @@
       "displayName" : "中国移动",
       "rules" : [
         {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "12.0.2",
+          "bundleID" : "cn.10086.app",
+          "createdAt" : "2026-09-07T09:12:23Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 106,
+          "name" : "隐藏 UIView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "CMMainWindow"
+              }
+            ],
+            "className" : "UIView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CAGradientLayer",
+            "owningViewControllerClass" : "CMStartViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UINavigationTransitionView"
+            ],
+            "subviewClassHints" : [
+              "UIView",
+              "UIImageView",
+              "UIButton",
+              "UIButton",
+              "UIImageView",
+              "SPButton"
+            ],
+            "superclassNames" : [
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "CMMainWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-07T09:12:23Z",
+          "uuid" : "04B9205B-E7D9-408F-B318-B3BAED7F6C60"
+        },
+        {
           "action" : "activateControl",
           "ambiguityMargin" : 15,
           "appVersionCreated" : "12.0.2",
@@ -98,6 +177,85 @@
           },
           "updatedAt" : "2026-08-22T10:36:52Z",
           "uuid" : "41467404-7DF4-44CA-BE2A-A640BF865054"
+        },
+        {
+          "action" : "collapse",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "12.0.2",
+          "bundleID" : "cn.10086.app",
+          "createdAt" : "2026-09-07T09:07:06Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 121,
+          "name" : "隐藏 UIView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "CMMainWindow"
+              }
+            ],
+            "className" : "UIView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{-58.950000000000017, -127.80000000000007}, {510.89999999999998, 1107.5999999999999}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CAGradientLayer",
+            "owningViewControllerClass" : "CMStartViewController",
+            "relativeGeometry" : {
+              "height" : 1.3,
+              "width" : 1.3,
+              "x" : -0.14999999999999999,
+              "y" : -0.14999999999999999
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UINavigationTransitionView"
+            ],
+            "subviewClassHints" : [
+              "UIView",
+              "UIImageView",
+              "UIButton",
+              "UIButton",
+              "UIImageView",
+              "SPButton"
+            ],
+            "superclassNames" : [
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "CMMainWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-07T09:08:54Z",
+          "uuid" : "5311BBA7-656E-4A0D-9CE6-A65E12F9BE7F"
         }
       ]
     },
@@ -770,6 +928,193 @@
           },
           "updatedAt" : "2026-08-15T04:18:05Z",
           "uuid" : "BD8A5CD9-C8C2-4375-B178-037F99324AB1"
+        }
+      ]
+    },
+    {
+      "bundleID" : "com.autohome",
+      "displayName" : "汽车之家",
+      "rules" : [
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "11.87.4",
+          "bundleID" : "com.autohome",
+          "createdAt" : "2026-09-08T04:18:54Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 124,
+          "name" : "隐藏 AHADLaunchView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "AHOpenADView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "AHNavigationView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "AHPromptWindow"
+              }
+            ],
+            "className" : "AHADLaunchView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : true,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "AHLaunchViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UIView"
+            ],
+            "superclassNames" : [
+              "AHAdTracingView",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "AHPromptWindow",
+            "windowLevel" : 1001
+          },
+          "updatedAt" : "2026-09-08T04:18:54Z",
+          "uuid" : "22E53C23-61FD-4681-9403-BD264D83BD06"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "11.87.4",
+          "bundleID" : "com.autohome",
+          "createdAt" : "2026-09-08T04:17:42Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 129,
+          "name" : "隐藏 AHOpenADView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "AHNavigationView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "AHPromptWindow"
+              }
+            ],
+            "className" : "AHOpenADView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 851.66666666666663}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : true,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "AHLaunchViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "AHLaunchScreenView"
+            ],
+            "subviewClassHints" : [
+              "UIView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "AHPromptWindow",
+            "windowLevel" : 1001
+          },
+          "updatedAt" : "2026-09-08T04:17:42Z",
+          "uuid" : "90F0F599-02CF-446D-93D6-75ED9B6F3DEF"
         }
       ]
     },
@@ -1904,6 +2249,127 @@
       ]
     },
     {
+      "bundleID" : "com.cainiao.cnwireless",
+      "displayName" : "菜鸟",
+      "rules" : [
+        {
+          "action" : "activateControl",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "8.11.904",
+          "bundleID" : "com.cainiao.cnwireless",
+          "createdAt" : "2026-09-07T08:42:47Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 118,
+          "name" : "启动自动跳过 Cainiao4iPhone.CNBPackageManagementListAnchorHeadView",
+          "notes" : "倒计时页确认的原生控件；仅在启动阶段首次出现时触发其既有主动作。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "Cainiao4iPhone.CNBPackageManagementListAnchorFloatView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UINavigationTransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              }
+            ],
+            "className" : "Cainiao4iPhone.CNBPackageManagementListAnchorHeadView",
+            "classOrigin" : "application",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownControlEvents" : 64,
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "semanticLaunchActionConfirmed",
+            "countdownMethodOwnerClass" : "Cainiao4iPhone.CNBPackageManagementListAnchorHeadView",
+            "countdownMethodOwnerDepth" : 1,
+            "countdownMethodOwnerRelation" : "anchorSelf",
+            "countdownMethodSelector" : "actionButtonClick",
+            "countdownMethodSourceClass" : "UIButton",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownSignalObserved" : false,
+            "countdownStrategy" : "anchoredNativeAction",
+            "countdownStructuralLaunchAction" : true,
+            "initialFrame" : "{{0, 54}, {393, 42}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "CNBHomeViewController",
+            "relativeGeometry" : {
+              "height" : 0.050000000000000003,
+              "width" : 1,
+              "x" : 0,
+              "y" : -0.14999999999999999
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UIView",
+              "Cainiao4iPhone.CNBPackageManagementListAnchorSelectView"
+            ],
+            "subviewClassHints" : [
+              "UIStackView",
+              "UIButton"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-07T08:42:47Z",
+          "uuid" : "B4B90669-CE40-4156-A7E3-1FA7C10DCC52"
+        }
+      ]
+    },
+    {
       "bundleID" : "com.chinaunicom.mobilebusiness",
       "displayName" : "中国联通",
       "rules" : [
@@ -1913,7 +2379,7 @@
           "appVersionCreated" : "12.11",
           "bundleID" : "com.chinaunicom.mobilebusiness",
           "createdAt" : "2026-08-22T07:47:35Z",
-          "enabled" : false,
+          "enabled" : true,
           "failOpen" : true,
           "lastMatchedAppVersion" : null,
           "matchOncePerInstance" : true,
@@ -3430,6 +3896,99 @@
           "ambiguityMargin" : 15,
           "appVersionCreated" : "1.8.2",
           "bundleID" : "com.jd.jdlogistic",
+          "createdAt" : "2026-12-13T14:25:18Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 108,
+          "name" : "启动自动跳过 FlutterView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "FlutterView",
+            "classOrigin" : "application",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "noArgumentTick",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "JDBSHPlayerDispatchTimer",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "_onTickBlock",
+            "countdownMethodSkipSelector" : "_onActionBlock",
+            "countdownMethodSourceClass" : "FlutterView",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerPairedMethods" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "passiveTickSemanticAction",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "FlutterMetalLayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "MainViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UIScrollView",
+              "ChildClippingView",
+              "FlutterOverlayView",
+              "ChildClippingView",
+              "FlutterOverlayView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-13T14:25:18Z",
+          "uuid" : "33C26781-F5EE-4389-8C84-5DEEEE8C13EC"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "1.8.2",
+          "bundleID" : "com.jd.jdlogistic",
           "createdAt" : "2026-08-30T06:03:56Z",
           "enabled" : true,
           "failOpen" : true,
@@ -3668,6 +4227,8 @@
             "isWindow" : false,
             "isWindowRootView" : true,
             "launchMaximumDuration" : 15,
+            "launchSemanticBuild" : "2026081800",
+            "launchSemanticShape" : "2,0,2,0,2,0,3,0,S,0",
             "layerClassName" : "FlutterMetalLayer",
             "lifecycleScope" : "launchOnly",
             "owningViewControllerClass" : "MainViewController",
@@ -4668,6 +5229,187 @@
       ]
     },
     {
+      "bundleID" : "com.mfcloudcalculate.123networkdisk",
+      "displayName" : "123云盘",
+      "rules" : [
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "3.3.9",
+          "bundleID" : "com.mfcloudcalculate.123networkdisk",
+          "createdAt" : "2026-12-26T14:01:12Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "objectInteger",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "FTSplashAd",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "tem_baseAdCountdownUpdate:time:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "UINavigationController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UINavigationTransitionView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-26T14:01:12Z",
+          "uuid" : "2D6A6F96-4A78-419F-9AEE-D69369A3B24E"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "3.2.8",
+          "bundleID" : "com.mfcloudcalculate.123networkdisk",
+          "createdAt" : "2026-12-19T16:17:42Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "integer",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "ATSplashCustomEvent",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "trackSplashAdCountdownTime:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "UINavigationController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UINavigationTransitionView",
+              "UINavigationBar"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-19T16:17:42Z",
+          "uuid" : "A0CCD1B3-AACC-4318-ACBB-79AE7FBD083D"
+        }
+      ]
+    },
+    {
       "bundleID" : "com.mmbang.neighborhood",
       "displayName" : "叮咚买菜",
       "rules" : [
@@ -4863,6 +5605,120 @@
       "bundleID" : "com.momomobile.butterfly",
       "displayName" : "小熊油耗",
       "rules" : [
+        {
+          "action" : "activateControl",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "3.8.5",
+          "bundleID" : "com.momomobile.butterfly",
+          "createdAt" : "2026-12-26T13:57:38Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 118,
+          "name" : "启动自动跳过 bearas.BRFloatAdView",
+          "notes" : "倒计时页确认的原生控件；仅在启动阶段首次出现时触发其既有主动作。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "_TtGC7SwiftUI14_UIHostingViewV6bearas12BRFuelUIView_",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UINavigationTransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              }
+            ],
+            "className" : "bearas.BRFloatAdView",
+            "classOrigin" : "application",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownControlEvents" : 64,
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "semanticLaunchActionConfirmed",
+            "countdownMethodOwnerClass" : "bearas.BRFloatAdView",
+            "countdownMethodOwnerDepth" : 1,
+            "countdownMethodOwnerRelation" : "anchorSelf",
+            "countdownMethodSelector" : "closeBtnDidClick",
+            "countdownMethodSourceClass" : "UIButton",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownSignalObserved" : false,
+            "countdownStrategy" : "anchoredNativeAction",
+            "countdownStructuralLaunchAction" : true,
+            "initialFrame" : "{{321, 667}, {72, 86}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "_TtGC7SwiftUI19UIHostingControllerV6bearas12BRFuelUIView_",
+            "relativeGeometry" : {
+              "height" : 0.10000000000000001,
+              "width" : 0.20000000000000001,
+              "x" : 0.80000000000000004,
+              "y" : 0.80000000000000004
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "SwiftUI.HostingScrollView"
+            ],
+            "subviewClassHints" : [
+              "UIButton",
+              "SDAnimatedImageView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-26T13:57:38Z",
+          "uuid" : "A3BF7BCC-B407-4ADE-A216-F45881C529AC"
+        },
         {
           "action" : "activateControl",
           "ambiguityMargin" : 15,
@@ -5799,6 +6655,304 @@
       ]
     },
     {
+      "bundleID" : "com.people.togethertv",
+      "displayName" : "人人视频",
+      "rules" : [
+        {
+          "action" : "removeFromSuperview",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "2.5",
+          "bundleID" : "com.people.togethertv",
+          "createdAt" : "2026-09-11T10:07:34Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 111,
+          "name" : "隐藏 GDTSplashDLView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 1
+              },
+              {
+                "accessibilityIdentifier" : "splash_ad",
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "GDTSplashDLView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "GDTSplashViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "GDTDLRootView"
+            ],
+            "superclassNames" : [
+              "GDTAdDLView",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-11T10:11:32Z",
+          "uuid" : "212A0704-AE36-42C0-927B-3F4DC26CD173"
+        },
+        {
+          "action" : "collapse",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "2.5",
+          "bundleID" : "com.people.togethertv",
+          "createdAt" : "2026-09-11T10:15:20Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 86,
+          "name" : "隐藏 UITransitionView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "accessibilityIdentifier" : "splash_ad",
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UITransitionView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : true,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 2,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "YiQiKanVideo.YQKLeboDragFloatBtn",
+              "UITransitionView",
+              "BXBottomTapShieldView"
+            ],
+            "subviewClassHints" : [
+              "UIDropShadowView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-11T10:16:03Z",
+          "uuid" : "4ED9D684-CD5C-43D9-840F-4FAA416A52A0"
+        },
+        {
+          "action" : "removeFromSuperview",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "2.5",
+          "bundleID" : "com.people.togethertv",
+          "createdAt" : "2026-09-11T07:03:11Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 44,
+          "name" : "移除人人视频外层开屏视图",
+          "notes" : "精确移除 YQKTabbarViewController.yqk_splashAdRequest 创建的 App 自有全屏 YQKSplashView。不移除 GDTSplashDLView 等 SDK 内层，不触碰 UIWindow 或根视图，避免留下白屏容器。",
+          "schemaVersion" : 21,
+          "target" : {
+            "className" : "YQKSplashView",
+            "classOrigin" : "application",
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ]
+          },
+          "updatedAt" : "2026-09-11T07:46:37Z",
+          "uuid" : "7A7B563F-AD0F-4777-87D8-DF02973E2FFF"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "2.5",
+          "bundleID" : "com.people.togethertv",
+          "createdAt" : "2026-09-11T10:12:57Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 86,
+          "name" : "隐藏 UITransitionView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "accessibilityIdentifier" : "splash_ad",
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UITransitionView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : true,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 2,
+            "sameClassIndex" : 1,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UITransitionView",
+              "YiQiKanVideo.YQKLeboDragFloatBtn",
+              "BXBottomTapShieldView"
+            ],
+            "subviewClassHints" : [
+              "UIView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-11T10:14:08Z",
+          "uuid" : "7D0A5681-A6EF-47FA-96D4-4B37D3EE2F22"
+        },
+        {
+          "action" : "removeFromSuperview",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "2.5",
+          "bundleID" : "com.people.togethertv",
+          "createdAt" : "2026-09-11T10:08:11Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 94,
+          "name" : "隐藏 UIView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 1
+              },
+              {
+                "accessibilityIdentifier" : "splash_ad",
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UIView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "GDTSplashViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "GDTSplashDLView"
+            ],
+            "superclassNames" : [
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-11T10:10:57Z",
+          "uuid" : "9634BE5E-3308-4BB3-9F9B-90F0D3E79A1A"
+        }
+      ]
+    },
+    {
       "bundleID" : "com.ruanmei.ithome",
       "displayName" : "IT之家",
       "rules" : [
@@ -5906,6 +7060,328 @@
           },
           "updatedAt" : "2026-08-27T10:08:51Z",
           "uuid" : "1178B20F-EB1D-4CE2-BFC3-0946AC634B44"
+        }
+      ]
+    },
+    {
+      "bundleID" : "com.ruitongkanjia.vcam360",
+      "displayName" : "萤视通",
+      "rules" : [
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "1.0.7",
+          "bundleID" : "com.ruitongkanjia.vcam360",
+          "createdAt" : "2026-09-18T00:25:45Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 109,
+          "name" : "隐藏 UITransitionView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UITransitionView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "GGTabBarController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UITabBar",
+              "UIView"
+            ],
+            "subviewClassHints" : [
+              "UIViewControllerWrapperView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-18T00:25:45Z",
+          "uuid" : "04879710-6EA4-4424-9A96-B657C01BE959"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "1.0.7",
+          "bundleID" : "com.ruitongkanjia.vcam360",
+          "createdAt" : "2026-09-18T00:26:32Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 101,
+          "name" : "隐藏 GDTAdUnifiedNativeDLView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "accessibilityIdentifier" : "mediaView_id",
+                "className" : "GDTMediaView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "GDTUnifiedNativeAdView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIImageView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIImageView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "SFLaunchView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "GDTAdUnifiedNativeDLView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 862}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UDK_GDTDLRootView"
+            ],
+            "superclassNames" : [
+              "GDTAdDLView",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-18T00:26:32Z",
+          "uuid" : "8DDE6829-15A2-475E-B3F2-3D151BE5DD7C"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "1.0.7",
+          "bundleID" : "com.ruitongkanjia.vcam360",
+          "createdAt" : "2026-09-18T00:24:37Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "integer",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "ATSplashCustomEvent",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "atOnSplashAdCountdownTime:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "GGTabBarController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UITransitionView",
+              "UITabBar",
+              "UIView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-18T00:24:37Z",
+          "uuid" : "CEA1B3AB-99C8-4156-8C83-93DA3C25DDE8"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "1.0.7",
+          "bundleID" : "com.ruitongkanjia.vcam360",
+          "createdAt" : "2026-09-18T00:27:03Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 94,
+          "name" : "隐藏 UIView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 1
+              },
+              {
+                "accessibilityIdentifier" : "splash_ad",
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UIView",
+            "classOrigin" : "framework",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "GDTSplashViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "GDTSplashDLView"
+            ],
+            "superclassNames" : [
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-18T00:27:03Z",
+          "uuid" : "E7B28F65-756E-470F-8EE9-907B7D29CCD9"
         }
       ]
     },
@@ -6837,6 +8313,79 @@
           "ambiguityMargin" : 15,
           "appVersionCreated" : "7.6.2",
           "bundleID" : "com.tencent.cmocmna",
+          "createdAt" : "2026-09-08T11:46:37Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 124,
+          "name" : "隐藏 MSSplashScreenView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 2,
+                "sameClassIndex" : 1
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "MSSplashScreenView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : true,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "MSSplashAdViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UIView"
+            ],
+            "subviewClassHints" : [
+              "UIView",
+              "MSCircularProgressBar",
+              "UIImageView"
+            ],
+            "superclassNames" : [
+              "MSADTouchView",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 2010
+          },
+          "updatedAt" : "2026-09-08T11:46:37Z",
+          "uuid" : "91771941-6ACD-4BE6-B5E5-5984BEB8A582"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "7.6.2",
+          "bundleID" : "com.tencent.cmocmna",
           "createdAt" : "2026-09-05T09:59:36Z",
           "enabled" : true,
           "failOpen" : true,
@@ -6893,6 +8442,97 @@
           },
           "updatedAt" : "2026-09-05T09:59:36Z",
           "uuid" : "AC0EECED-0379-4465-86FA-C13C49288418"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "7.6.2",
+          "bundleID" : "com.tencent.cmocmna",
+          "createdAt" : "2026-12-26T14:00:11Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "noArgumentCountdownInteger",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "MSBaseSplashAd",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "adLoadCountDown",
+            "countdownMethodSkipSelector" : "dismiss",
+            "countdownMethodSourceClass" : "UILayoutContainerView",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerPairedMethods" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "passiveTickSemanticAction",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "MnaTabBarViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UITransitionView",
+              "UITabBar"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-26T14:00:11Z",
+          "uuid" : "B74E82B6-199D-4EA2-82A7-026E962C0D98"
         },
         {
           "action" : "finishCountdown",
@@ -8043,264 +9683,11 @@
       "displayName" : "下厨房",
       "rules" : [
         {
-          "action" : "hide",
-          "ambiguityMargin" : 15,
-          "appVersionCreated" : "238.9.51",
-          "bundleID" : "com.xiachufang.recipe",
-          "createdAt" : "2026-08-28T10:47:01Z",
-          "enabled" : true,
-          "failOpen" : true,
-          "lastMatchedAppVersion" : null,
-          "matchOncePerInstance" : true,
-          "matchPolicy" : "bestCandidate",
-          "maxMatchesPerWindow" : 1,
-          "minimumScore" : 52,
-          "name" : "隐藏 recipe.LaunchADWindow",
-          "notes" : "",
-          "schemaVersion" : 21,
-          "target" : {
-            "ancestorSignature" : [
-
-            ],
-            "className" : "recipe.LaunchADWindow",
-            "classOrigin" : "application",
-            "initialFrame" : "{{0, 0}, {393, 852}}",
-            "isUIControl" : false,
-            "layerClassName" : "UIWindowLayer",
-            "siblingHints" : [
-
-            ],
-            "subviewClassHints" : [
-              "UITransitionView"
-            ],
-            "superclassNames" : [
-              "UIWindow",
-              "UIView",
-              "UIResponder",
-              "NSObject"
-            ],
-            "supportsPrimaryAction" : false
-          },
-          "updatedAt" : "2026-08-28T10:47:01Z",
-          "uuid" : "3A5045B2-E097-490C-AA42-459DA5305994"
-        },
-        {
-          "action" : "activateControl",
-          "ambiguityMargin" : 15,
-          "appVersionCreated" : "238.9.51",
-          "bundleID" : "com.xiachufang.recipe",
-          "createdAt" : "2026-08-14T04:59:02Z",
-          "enabled" : true,
-          "failOpen" : true,
-          "lastMatchedAppVersion" : null,
-          "matchOncePerInstance" : true,
-          "matchPolicy" : "uniqueHighConfidence",
-          "maxMatchesPerWindow" : 1,
-          "minimumScore" : 126,
-          "name" : "启动自动跳过 recipe.XCFLaunchADSkipButton",
-          "notes" : "倒计时页确认的原生控件；仅在启动阶段首次出现时触发其既有主动作。",
-          "schemaVersion" : 21,
-          "target" : {
-            "ancestorSignature" : [
-              {
-                "className" : "recipe.LaunchFeedADActionView",
-                "sameClassCount" : 1,
-                "sameClassIndex" : 0
-              },
-              {
-                "className" : "recipe.LaunchFeedADTemplate",
-                "sameClassCount" : 1,
-                "sameClassIndex" : 0
-              },
-              {
-                "className" : "recipe.LaunchFeedGDTADTemplate",
-                "sameClassCount" : 1,
-                "sameClassIndex" : 0
-              },
-              {
-                "className" : "UIView",
-                "sameClassCount" : 1,
-                "sameClassIndex" : 0
-              },
-              {
-                "className" : "UIDropShadowView",
-                "sameClassCount" : 1,
-                "sameClassIndex" : 0
-              },
-              {
-                "className" : "UITransitionView",
-                "sameClassCount" : 1,
-                "sameClassIndex" : 0
-              },
-              {
-                "className" : "recipe.LaunchADWindow"
-              }
-            ],
-            "className" : "recipe.XCFLaunchADSkipButton",
-            "classOrigin" : "application",
-            "countdownActivationTiming" : "immediateOnMatch",
-            "countdownEvidenceMode" : "decrementConfirmed",
-            "countdownSignalCount" : 1,
-            "countdownSignalDistance" : 0,
-            "countdownSignalObserved" : true,
-            "countdownSignalRelation" : "controlDescendant",
-            "countdownStrategy" : "nativePrimaryAction",
-            "initialFrame" : "{{303, 40}, {70, 30}}",
-            "isDirectWindowChild" : false,
-            "isolatedWindow" : true,
-            "isPrimaryWindowRoot" : 0,
-            "isUIControl" : true,
-            "isWindow" : false,
-            "isWindowRootView" : false,
-            "launchMaximumDuration" : 15,
-            "layerClassName" : "CALayer",
-            "lifecycleScope" : "launchOnly",
-            "owningViewControllerClass" : "recipe.LaunchScreenPlaceholderVC",
-            "primaryActionCount" : 1,
-            "relativeGeometry" : {
-              "height" : 0.050000000000000003,
-              "width" : 0.20000000000000001,
-              "x" : 0.75,
-              "y" : 0.050000000000000003
-            },
-            "sameClassCount" : 1,
-            "sameClassIndex" : 0,
-            "sceneRole" : "UIWindowSceneSessionRoleApplication",
-            "siblingHints" : [
-              "GDTLogoView",
-              "recipe.ADRotationView"
-            ],
-            "subviewClassHints" : [
-              "UIButtonLabel"
-            ],
-            "superclassNames" : [
-              "UIButton",
-              "UIControl",
-              "UIView",
-              "UIResponder",
-              "NSObject"
-            ],
-            "supportsPrimaryAction" : true,
-            "windowClass" : "recipe.LaunchADWindow",
-            "windowLevel" : 1999
-          },
-          "updatedAt" : "2026-08-14T04:59:02Z",
-          "uuid" : "81F02178-C931-4C12-BF2F-6311E52BCC68"
-        },
-        {
-          "action" : "hide",
-          "ambiguityMargin" : 15,
-          "appVersionCreated" : "238.9.51",
-          "bundleID" : "com.xiachufang.recipe",
-          "createdAt" : "2026-08-28T12:31:38Z",
-          "enabled" : true,
-          "failOpen" : true,
-          "lastMatchedAppVersion" : null,
-          "matchOncePerInstance" : true,
-          "matchPolicy" : "bestCandidate",
-          "maxMatchesPerWindow" : 1,
-          "minimumScore" : 87,
-          "name" : "隐藏 recipe.LaunchADWindow",
-          "notes" : "",
-          "schemaVersion" : 21,
-          "target" : {
-            "accessibilityIdentifier" : "splash_ad",
-            "ancestorSignature" : [
-
-            ],
-            "className" : "recipe.LaunchADWindow",
-            "classOrigin" : "application",
-            "initialFrame" : "{{0, 0}, {393, 852}}",
-            "isUIControl" : false,
-            "layerClassName" : "UIWindowLayer",
-            "siblingHints" : [
-
-            ],
-            "subviewClassHints" : [
-              "UITransitionView",
-              "UIImageView",
-              "UITransitionView",
-              "BXBottomTapShieldView"
-            ],
-            "superclassNames" : [
-              "UIWindow",
-              "UIView",
-              "UIResponder",
-              "NSObject"
-            ],
-            "supportsPrimaryAction" : false
-          },
-          "updatedAt" : "2026-08-28T12:31:38Z",
-          "uuid" : "C847A5A0-AD2E-49A1-80E8-AA09FCAAF39E"
-        },
-        {
-          "action" : "hide",
-          "ambiguityMargin" : 15,
-          "appVersionCreated" : "238.9.51",
-          "bundleID" : "com.xiachufang.recipe",
-          "createdAt" : "2026-08-28T12:34:13Z",
-          "enabled" : true,
-          "failOpen" : true,
-          "lastMatchedAppVersion" : null,
-          "matchOncePerInstance" : true,
-          "matchPolicy" : "bestCandidate",
-          "maxMatchesPerWindow" : 1,
-          "minimumScore" : 94,
-          "name" : "隐藏 UITransitionView",
-          "notes" : "",
-          "schemaVersion" : 21,
-          "target" : {
-            "ancestorSignature" : [
-              {
-                "accessibilityIdentifier" : "splash_ad",
-                "className" : "recipe.LaunchADWindow"
-              }
-            ],
-            "className" : "UITransitionView",
-            "classOrigin" : "framework",
-            "initialFrame" : "{{0, 0}, {393, 852}}",
-            "isDirectWindowChild" : true,
-            "isolatedWindow" : true,
-            "isPrimaryWindowRoot" : 0,
-            "isUIControl" : false,
-            "isWindow" : false,
-            "isWindowRootView" : false,
-            "layerClassName" : "CALayer",
-            "relativeGeometry" : {
-              "height" : 1,
-              "width" : 1,
-              "x" : 0,
-              "y" : 0
-            },
-            "sameClassCount" : 2,
-            "sameClassIndex" : 1,
-            "sceneRole" : "UIWindowSceneSessionRoleApplication",
-            "siblingHints" : [
-              "UITransitionView",
-              "UIImageView",
-              "BXBottomTapShieldView"
-            ],
-            "subviewClassHints" : [
-              "UIView"
-            ],
-            "superclassNames" : [
-              "UIView",
-              "UIResponder",
-              "NSObject"
-            ],
-            "supportsPrimaryAction" : false,
-            "windowClass" : "recipe.LaunchADWindow",
-            "windowLevel" : 1999
-          },
-          "updatedAt" : "2026-08-28T12:34:13Z",
-          "uuid" : "C9B734C5-767D-4CE2-807F-EA244C93C28D"
-        },
-        {
           "action" : "finishCountdown",
           "ambiguityMargin" : 15,
           "appVersionCreated" : "238.9.51",
           "bundleID" : "com.xiachufang.recipe",
-          "createdAt" : "2026-08-28T05:24:34Z",
+          "createdAt" : "2026-12-19T13:10:38Z",
           "enabled" : true,
           "failOpen" : true,
           "lastMatchedAppVersion" : null,
@@ -8335,7 +9722,7 @@
             "countdownMethodCallbackSignature" : "integer",
             "countdownMethodDiscovered" : true,
             "countdownMethodObserved" : true,
-            "countdownMethodOwnerClass" : "BD_SplashAdsManager",
+            "countdownMethodOwnerClass" : "QM_SplashAdsManager",
             "countdownMethodOwnerDepth" : 0,
             "countdownMethodOwnerRelation" : "runtimeOwner",
             "countdownMethodSelector" : "timerCountDownWith:",
@@ -8381,8 +9768,362 @@
             "windowClass" : "UIWindow",
             "windowLevel" : 0
           },
-          "updatedAt" : "2026-08-28T05:24:34Z",
-          "uuid" : "E0A864D6-EB42-46C0-A9BE-14050E409DA2"
+          "updatedAt" : "2026-12-19T13:10:38Z",
+          "uuid" : "8996867E-1DF4-4123-BA23-07F39EFFC95C"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "238.9.51",
+          "bundleID" : "com.xiachufang.recipe",
+          "createdAt" : "2026-12-13T04:07:43Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "integer",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "Oct_SplashAdsManager",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "timerCountDownWith:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "recipe.XCFTabbarViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UITransitionView",
+              "UITabBar",
+              "recipe.DrawerView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-13T04:07:43Z",
+          "uuid" : "A1B8B0CF-BF45-45C5-85D2-D42FE7DC41C4"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "238.9.51",
+          "bundleID" : "com.xiachufang.recipe",
+          "createdAt" : "2026-12-13T04:08:48Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "integer",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "Oct_SplashAdsManager",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "timerCountDownWith:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "recipe.XCFTabbarViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UITransitionView",
+              "UITabBar",
+              "recipe.DrawerView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-13T04:08:48Z",
+          "uuid" : "DDA3211B-A686-4055-9D05-4DE9F8ED0640"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "238.9.51",
+          "bundleID" : "com.xiachufang.recipe",
+          "createdAt" : "2026-12-13T14:22:31Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "integer",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "Oct_SplashAdsManager",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "timerCountDownWith:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "recipe.XCFTabbarViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UITransitionView",
+              "UITabBar",
+              "recipe.DrawerView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-13T14:22:31Z",
+          "uuid" : "FC12FB5D-4DED-440C-A966-DBBE7E0F40BF"
+        }
+      ]
+    },
+    {
+      "bundleID" : "com.xiaoxiangzi.hsh",
+      "displayName" : "卡组之家",
+      "rules" : [
+        {
+          "action" : "removeFromSuperview",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "3.4.0",
+          "bundleID" : "com.xiaoxiangzi.hsh",
+          "createdAt" : "2026-09-08T09:44:43Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 118,
+          "name" : "隐藏 CSJSplashView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "FlutterView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "CSJSplashView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "FlutterViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UIScrollView",
+              "ChildClippingView"
+            ],
+            "subviewClassHints" : [
+              "CSJNativeExpressSplashVideoAdView",
+              "UIImageView",
+              "CSJSkipButton",
+              "UIButton",
+              "UILabel"
+            ],
+            "superclassNames" : [
+              "CSJAdBaseView",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-09-08T10:07:37Z",
+          "uuid" : "EABB9AF8-6B2F-49CF-A8B6-8A2585AB4DC7"
         }
       ]
     },
@@ -9361,18 +11102,447 @@
           },
           "updatedAt" : "2026-08-30T03:29:45Z",
           "uuid" : "B8556A3B-E81F-4EB2-A467-01D72056B85A"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "7.51.0",
+          "bundleID" : "net.colorfulclouds.app.pro",
+          "createdAt" : "2026-10-01T02:13:49Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 118,
+          "name" : "隐藏 ColorfulCloudsPro.CYToastBgMangerView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UINavigationTransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              }
+            ],
+            "className" : "ColorfulCloudsPro.CYToastBgMangerView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "CYMainController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "CYMainScrollView",
+              "ColorfulCloudsPro.CYMainTopView",
+              "UIView"
+            ],
+            "subviewClassHints" : [
+              "UIView",
+              "ColorfulCloudsPro.CYW01View"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-10-01T02:13:49Z",
+          "uuid" : "DEEDCBDC-CF88-4C2B-86B5-05C4092DC7E9"
+        }
+      ]
+    },
+    {
+      "bundleID" : "net.qihoo.360mobilesafe",
+      "displayName" : "360手机卫士",
+      "rules" : [
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "9.4.9",
+          "bundleID" : "net.qihoo.360mobilesafe",
+          "createdAt" : "2026-12-19T13:33:54Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 88,
+          "name" : "隐藏 CSJSplashView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "CSJSplashView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 758}}",
+            "isDirectWindowChild" : true,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "relativeGeometry" : {
+              "height" : 0.90000000000000002,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UITransitionView",
+              "BXBottomTapShieldView"
+            ],
+            "subviewClassHints" : [
+              "CSJNativeExpressSplashVideoAdView",
+              "UIImageView",
+              "CSJSkipButton",
+              "UIButton",
+              "UILabel",
+              "MSAdSplashSkipView",
+              "UIView"
+            ],
+            "superclassNames" : [
+              "CSJAdBaseView",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-19T13:33:54Z",
+          "uuid" : "2C28C25C-57B6-41AA-8F0C-AD80E32BE4E8"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "9.4.9",
+          "bundleID" : "net.qihoo.360mobilesafe",
+          "createdAt" : "2026-12-19T13:36:20Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 118,
+          "name" : "隐藏 SEHomePromotionLargeCell",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UITableView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UINavigationTransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIViewControllerWrapperView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UILayoutContainerView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              }
+            ],
+            "className" : "SEHomePromotionLargeCell",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 514.77600000000007}, {393, 280.5625}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "owningViewControllerClass" : "SystemExpert.SEHomeViewController",
+            "relativeGeometry" : {
+              "height" : 0.34999999999999998,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0.40000000000000002
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "SystemExpert.SEHomeToolsGridCell",
+              "SystemExpert.SEHomeWeatherCell",
+              "SystemExpert.SEHomeSixGridCell",
+              "SystemExpert.SEHomeExaminationView",
+              "_UIScrollViewScrollIndicator",
+              "SystemExpert.SEHomeReusableHeaderView"
+            ],
+            "subviewClassHints" : [
+              "_UISystemBackgroundView",
+              "UITableViewCellContentView"
+            ],
+            "superclassNames" : [
+              "UITableViewCell",
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-19T13:36:20Z",
+          "uuid" : "52AB8113-71D0-472E-9BDA-58604AFAC35E"
+        },
+        {
+          "action" : "hide",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "9.4.9",
+          "bundleID" : "net.qihoo.360mobilesafe",
+          "createdAt" : "2026-12-19T13:34:33Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "bestCandidate",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 93,
+          "name" : "隐藏 KSSplashAdView",
+          "notes" : "",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "KSSplashAdView",
+            "classOrigin" : "application",
+            "initialFrame" : "{{0, 0}, {393, 758}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 0,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : false,
+            "layerClassName" : "CALayer",
+            "relativeGeometry" : {
+              "height" : 0.90000000000000002,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+              "UIView"
+            ],
+            "subviewClassHints" : [
+              "UIView"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-19T13:34:33Z",
+          "uuid" : "9B9750B1-0C1B-4E4F-8695-36E5540D1ECE"
+        },
+        {
+          "action" : "finishCountdown",
+          "ambiguityMargin" : 15,
+          "appVersionCreated" : "9.4.9",
+          "bundleID" : "net.qihoo.360mobilesafe",
+          "createdAt" : "2026-12-19T13:30:13Z",
+          "enabled" : true,
+          "failOpen" : true,
+          "lastMatchedAppVersion" : null,
+          "matchOncePerInstance" : true,
+          "matchPolicy" : "uniqueHighConfidence",
+          "maxMatchesPerWindow" : 1,
+          "minimumScore" : 96,
+          "name" : "启动自动跳过 UILayoutContainerView",
+          "notes" : "倒计时页实测的启动广告回调；仅在启动阶段将该回调的下一次正数倒计时归零。",
+          "schemaVersion" : 21,
+          "target" : {
+            "ancestorSignature" : [
+              {
+                "className" : "UIDropShadowView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UITransitionView",
+                "sameClassCount" : 1,
+                "sameClassIndex" : 0
+              },
+              {
+                "className" : "UIWindow"
+              }
+            ],
+            "className" : "UILayoutContainerView",
+            "classOrigin" : "framework",
+            "countdownActivationTiming" : "immediateOnMatch",
+            "countdownEmbeddedLaunchAnchor" : 1,
+            "countdownEvidenceMode" : "methodSignatureObserved",
+            "countdownMethodCallbackSignature" : "objectInteger",
+            "countdownMethodDiscovered" : true,
+            "countdownMethodObserved" : true,
+            "countdownMethodOwnerClass" : "GDTSplashAdImp",
+            "countdownMethodOwnerDepth" : 0,
+            "countdownMethodOwnerRelation" : "runtimeOwner",
+            "countdownMethodSelector" : "GDTfunctiona84jPK:didTickWithTimeLeft:",
+            "countdownMethodWindowClass" : "UIWindow",
+            "countdownRuntimeAnchorUniqueWindow" : true,
+            "countdownRuntimeOwnerSemantic" : true,
+            "countdownSignalObserved" : 0,
+            "countdownStrategy" : "tickCallbackZero",
+            "initialFrame" : "{{0, 0}, {393, 852}}",
+            "isDirectWindowChild" : false,
+            "isolatedWindow" : false,
+            "isPrimaryWindowRoot" : 1,
+            "isUIControl" : false,
+            "isWindow" : false,
+            "isWindowRootView" : true,
+            "launchMaximumDuration" : 15,
+            "layerClassName" : "CALayer",
+            "lifecycleScope" : "launchOnly",
+            "owningViewControllerClass" : "SystemExpert.MainViewController",
+            "relativeGeometry" : {
+              "height" : 1,
+              "width" : 1,
+              "x" : 0,
+              "y" : 0
+            },
+            "sameClassCount" : 1,
+            "sameClassIndex" : 0,
+            "sceneRole" : "UIWindowSceneSessionRoleApplication",
+            "siblingHints" : [
+
+            ],
+            "subviewClassHints" : [
+              "UITransitionView",
+              "SystemExpert.SETabBar"
+            ],
+            "superclassNames" : [
+              "UIView",
+              "UIResponder",
+              "NSObject"
+            ],
+            "supportsPrimaryAction" : false,
+            "windowClass" : "UIWindow",
+            "windowLevel" : 0
+          },
+          "updatedAt" : "2026-12-19T13:30:13Z",
+          "uuid" : "C1719F76-268C-4D50-964F-39CA31C6491C"
         }
       ]
     }
   ],
-  "createdAt" : "2026-09-07T06:07:43Z",
+  "createdAt" : "2026-12-27T00:27:58Z",
   "format" : "com.adlayer.rule-package",
   "formatVersion" : 1,
   "generator" : {
     "name" : "Flex 4 Beta",
     "ruleSchemaVersion" : 21,
-    "version" : "0.1.98"
+    "version" : "0.1.121"
   },
-  "packageID" : "0FD514FF-A3C2-47C4-939F-FDC6A51453D7",
+  "packageID" : "E7399DD9-40EB-4657-A5E7-7238818FEE8D",
   "scope" : "allApplications"
 }
