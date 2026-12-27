@@ -1,4 +1,24 @@
 Package: com.adlayer.roothide
+Version: 0.1.123
+Architecture: iphoneos-arm64e
+Maintainer: Flex 4 Beta Contributors
+Installed-Size: 3624
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
+Conflicts: com.adlayer.rootless
+Replaces: com.adlayer
+Provides: com.adlayer
+Filename: ./debs/Flex4beta.roothide_0.1.123.deb
+Size: 2050080
+MD5sum: 15461c7c4dd91d24ef8708c3b96c3af6
+SHA1: 869cbac0dce455ee7baf98fc1d8afab822b90928
+SHA256: ffaf806f92bd2e2e798c96b5534a588408fe89531a5f3de78a9ce5cb83495706
+Section: Tweaks
+Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
+Tag: role::enduser
+Author: ColorBlack
+Name: Flex 4 Beta
+
+Package: com.adlayer.roothide
 Version: 0.1.98+roothide
 Architecture: iphoneos-arm64e
 Maintainer: Flex 4 Beta Contributors
@@ -32,6 +52,26 @@ Size: 1900914
 MD5sum: 77dc693b5b16634cd844c46367697186
 SHA1: a4b125743dd70d336c0ee40a4cbd1c2f8c111ffe
 SHA256: 6fb7b39f3f4f40c7257e2e67c9811024f1c1cbfbef682d13c0a5ed9e94ba4c3c
+Section: Tweaks
+Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
+Tag: role::enduser
+Author: ColorBlack
+Name: Flex 4 Beta
+
+Package: com.adlayer.rootless
+Version: 0.1.123
+Architecture: iphoneos-arm64
+Maintainer: Flex 4 Beta Contributors
+Installed-Size: 3624
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
+Conflicts: com.adlayer.roothide
+Replaces: com.adlayer
+Provides: com.adlayer
+Filename: ./debs/Flex4beta.rootless_0.1.123.deb
+Size: 2051634
+MD5sum: 65e3e81f9033c6fc6b1e58ad44ff36d6
+SHA1: 98a128be7b07632cbc13b9dfcbcf22c1645fa914
+SHA256: 0bf680b7edc5956ecd5e3fa2d7aab057391f376cd4b526cdb826a0d5b3ef1b83
 Section: Tweaks
 Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
 Tag: role::enduser
@@ -112,22 +152,6 @@ Name: 支付宝助手 roothide
 
 Package: com.colorblack.bottomx
 Version: 0.2.67
-Architecture: iphoneos-arm64e
-Maintainer: Color Black
-Installed-Size: 1944
-Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 14.0)
-Filename: ./debs/Bottomx_0.2.67_roothide_隐根版.deb
-Size: 495284
-MD5sum: bddca6facfae39438062fa9e16959488
-SHA1: cfe8cefc004308006a4e88e4f2181f6401cb792c
-SHA256: 96655de0c41494ce1a3daf9e0bef21adc3c753a7cdd07089be5990448bb9a050
-Section: Tweaks
-Description: 点击底部小白条返回，如在二级，三级页面是返回上一级，如是 app 最顶层就会返回桌面。可以注入 app 使用。 银行类app可能不起作用; 感兴趣可以加 QQ 群 2059 28931
-Author: Color Black
-Name: Bottom-x roothide
-
-Package: com.colorblack.bottomx
-Version: 0.2.67
 Architecture: iphoneos-arm64
 Maintainer: Color Black
 Installed-Size: 1944
@@ -143,20 +167,20 @@ Author: Color Black
 Name: Bottom-x
 
 Package: com.colorblack.bottomx
-Version: 0.2.68
-Architecture: iphoneos-arm64
+Version: 0.2.67
+Architecture: iphoneos-arm64e
 Maintainer: Color Black
-Installed-Size: 2008
+Installed-Size: 1944
 Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 14.0)
-Filename: ./debs/Bottomx_0.2.68_越狱版.deb
-Size: 521046
-MD5sum: 2ac54ded7c4bf882f2946b04cccb816b
-SHA1: 91e89d5cda2bf771cabcdc9de3a3a1e38ef153c9
-SHA256: 7d6620cb104fa4d6e8b0aa57d5ad3ed701524ec94015289ab863e5eccab226eb
+Filename: ./debs/Bottomx_0.2.67_roothide_隐根版.deb
+Size: 495284
+MD5sum: bddca6facfae39438062fa9e16959488
+SHA1: cfe8cefc004308006a4e88e4f2181f6401cb792c
+SHA256: 96655de0c41494ce1a3daf9e0bef21adc3c753a7cdd07089be5990448bb9a050
 Section: Tweaks
 Description: 点击底部小白条返回，如在二级，三级页面是返回上一级，如是 app 最顶层就会返回桌面。可以注入 app 使用。 银行类app可能不起作用; 感兴趣可以加 QQ 群 2059 28931
 Author: Color Black
-Name: Bottom-x
+Name: Bottom-x roothide
 
 Package: com.colorblack.bottomx
 Version: 0.2.68
@@ -173,6 +197,22 @@ Section: Tweaks
 Description: 点击底部小白条返回，如在二级，三级页面是返回上一级，如是 app 最顶层就会返回桌面。可以注入 app 使用。 银行类app可能不起作用; 感兴趣可以加 QQ 群 2059 28931
 Author: Color Black
 Name: Bottom-x roothide
+
+Package: com.colorblack.bottomx
+Version: 0.2.68
+Architecture: iphoneos-arm64
+Maintainer: Color Black
+Installed-Size: 2008
+Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 14.0)
+Filename: ./debs/Bottomx_0.2.68_越狱版.deb
+Size: 521046
+MD5sum: 2ac54ded7c4bf882f2946b04cccb816b
+SHA1: 91e89d5cda2bf771cabcdc9de3a3a1e38ef153c9
+SHA256: 7d6620cb104fa4d6e8b0aa57d5ad3ed701524ec94015289ab863e5eccab226eb
+Section: Tweaks
+Description: 点击底部小白条返回，如在二级，三级页面是返回上一级，如是 app 最顶层就会返回桌面。可以注入 app 使用。 银行类app可能不起作用; 感兴趣可以加 QQ 群 2059 28931
+Author: Color Black
+Name: Bottom-x
 
 Package: com.colorblack.bottomx
 Version: 0.2.69
@@ -336,22 +376,6 @@ Name: 微信输入法_Google配色 Roothide
 
 Package: com.colorblack.wetypecolorgoogle
 Version: 1.1.4
-Architecture: iphoneos-arm64e
-Maintainer: colorblack
-Installed-Size: 144
-Depends: mobilesubstrate
-Filename: ./debs/微信输入法-Google毛玻璃配色_1.1.4_roothide.deb
-Size: 29256
-MD5sum: 5e4e4f5183eeb3a6cb6ecc5c3d6ff8c2
-SHA1: a0addf6a57421bb36c013a411062142e02c773e7
-SHA256: 4f35b4232a916e6ebd1c36cf8f8a537b23d846112021f51f09dcf3a217bf6ff0
-Section: 输入法皮肤
-Description: 微信输入法 Google 风格毛玻璃键盘配色 Roothide 版，适配深色、浅色模式；测试输入法版本 3.5.0。QQ群：205928931
-Author: colorblack
-Name: 微信输入法_Google配色 Roothide
-
-Package: com.colorblack.wetypecolorgoogle
-Version: 1.1.4
 Architecture: iphoneos-arm64
 Maintainer: colorblack
 Installed-Size: 144
@@ -367,20 +391,20 @@ Author: colorblack
 Name: 微信输入法_Google配色
 
 Package: com.colorblack.wetypecolorgoogle
-Version: 1.1.5
-Architecture: iphoneos-arm64
+Version: 1.1.4
+Architecture: iphoneos-arm64e
 Maintainer: colorblack
 Installed-Size: 144
 Depends: mobilesubstrate
-Filename: ./debs/微信输入法-Google毛玻璃配色_1.1.5_rootless.deb
-Size: 30232
-MD5sum: a752ea1e359525fe357be23f26a4539d
-SHA1: 0eacf88cfc18e9ee0b292942b70aecb53f52cb94
-SHA256: 3e1e31c0540a1c05f9db97cc12390130f9fd1302589dc9bb91e7e6788e922240
+Filename: ./debs/微信输入法-Google毛玻璃配色_1.1.4_roothide.deb
+Size: 29256
+MD5sum: 5e4e4f5183eeb3a6cb6ecc5c3d6ff8c2
+SHA1: a0addf6a57421bb36c013a411062142e02c773e7
+SHA256: 4f35b4232a916e6ebd1c36cf8f8a537b23d846112021f51f09dcf3a217bf6ff0
 Section: 输入法皮肤
-Description: 微信输入法 Google 风格毛玻璃键盘配色，适配深色、浅色模式；测试输入法版本 3.5.0。QQ群：205928931
+Description: 微信输入法 Google 风格毛玻璃键盘配色 Roothide 版，适配深色、浅色模式；测试输入法版本 3.5.0。QQ群：205928931
 Author: colorblack
-Name: 微信输入法_Google配色
+Name: 微信输入法_Google配色 Roothide
 
 Package: com.colorblack.wetypecolorgoogle
 Version: 1.1.5
@@ -398,21 +422,21 @@ Description: 微信输入法 Google 风格毛玻璃键盘配色 Roothide 版，�
 Author: colorblack
 Name: 微信输入法_Google配色 Roothide
 
-Package: com.colorblack.wetypematerialglass
-Version: 1.2.6
-Architecture: iphoneos-arm64e
+Package: com.colorblack.wetypecolorgoogle
+Version: 1.1.5
+Architecture: iphoneos-arm64
 Maintainer: colorblack
-Installed-Size: 220
+Installed-Size: 144
 Depends: mobilesubstrate
-Filename: ./debs/微信输入法-毛玻璃效果_1.2.6_roothide_iphoneos-arm64e.deb
-Size: 21874
-MD5sum: 674ea93be1199f2c2cde5f78aa185ed4
-SHA1: 05d1e1ca45510bd2d0f646dfbc8b8716e444c919
-SHA256: 7afd9e3aabc2c42b44d330d6ff1a5e0df7a024929b13802790344cfc5b62228d
+Filename: ./debs/微信输入法-Google毛玻璃配色_1.1.5_rootless.deb
+Size: 30232
+MD5sum: a752ea1e359525fe357be23f26a4539d
+SHA1: 0eacf88cfc18e9ee0b292942b70aecb53f52cb94
+SHA256: 3e1e31c0540a1c05f9db97cc12390130f9fd1302589dc9bb91e7e6788e922240
 Section: 输入法皮肤
-Description: 微信输入法启用毛玻璃效果，测试输入法版本号 3.5.0。1.2.6 独立适配浅色 Dock 风格毛玻璃，同时保留 1.2.5 暗黑模式效果。QQ群：205928931
+Description: 微信输入法 Google 风格毛玻璃键盘配色，适配深色、浅色模式；测试输入法版本 3.5.0。QQ群：205928931
 Author: colorblack
-Name: 微信输入法_毛玻璃效果 Roothide
+Name: 微信输入法_Google配色
 
 Package: com.colorblack.wetypematerialglass
 Version: 1.2.6
@@ -430,22 +454,21 @@ Description: 微信输入法启用毛玻璃效果，测试输入法版本号 3.5
 Author: colorblack
 Name: 微信输入法_毛玻璃效果
 
-Package: com.colorblack.wetypeskinswitcher
-Version: 0.1.16
+Package: com.colorblack.wetypematerialglass
+Version: 1.2.6
 Architecture: iphoneos-arm64e
 Maintainer: colorblack
-Installed-Size: 23112
-Depends: mobilesubstrate, firmware (>= 15.1), firmware (<< 17.0)
-Conflicts: com.colorblack.wetypematerialglass, com.colorblack.wetypecolorgoogle, com.colorblack.wetypetypewriter, com.colorblack.elegantgreen, com.colorblack.wetypeskinswitcher.relaxin
-Filename: ./debs/微信输入法皮肤切换器-_0.1.16_roothide.deb
-Size: 15278552
-MD5sum: 1dd0b001e98b8a06d86a061703e46738
-SHA1: f9e6a67101b340846b531a7992dff2d75d0a05cb
-SHA256: 5c493c891890050c5be0b149e70a5dfc2357c5e6fd3a24c518b484e5b13ea129
+Installed-Size: 220
+Depends: mobilesubstrate
+Filename: ./debs/微信输入法-毛玻璃效果_1.2.6_roothide_iphoneos-arm64e.deb
+Size: 21874
+MD5sum: 674ea93be1199f2c2cde5f78aa185ed4
+SHA1: 05d1e1ca45510bd2d0f646dfbc8b8716e444c919
+SHA256: 7afd9e3aabc2c42b44d330d6ff1a5e0df7a024929b13802790344cfc5b62228d
 Section: 输入法皮肤
-Description: 微信输入法皮肤切换器，暂时5款，2款免费（免费单独下载其他包即可）3款收费，后期不定期更新。QQ群：205928931
-Author: 待配置
-Name: 微信输入法皮肤切换器（RootHide）
+Description: 微信输入法启用毛玻璃效果，测试输入法版本号 3.5.0。1.2.6 独立适配浅色 Dock 风格毛玻璃，同时保留 1.2.5 暗黑模式效果。QQ群：205928931
+Author: colorblack
+Name: 微信输入法_毛玻璃效果 Roothide
 
 Package: com.colorblack.wetypeskinswitcher
 Version: 0.1.16
@@ -465,21 +488,21 @@ Author: 待配置
 Name: 微信输入法皮肤切换器（Rootless）
 
 Package: com.colorblack.wetypeskinswitcher
-Version: 0.1.17
-Architecture: iphoneos-arm64
+Version: 0.1.16
+Architecture: iphoneos-arm64e
 Maintainer: colorblack
-Installed-Size: 23128
+Installed-Size: 23112
 Depends: mobilesubstrate, firmware (>= 15.1), firmware (<< 17.0)
 Conflicts: com.colorblack.wetypematerialglass, com.colorblack.wetypecolorgoogle, com.colorblack.wetypetypewriter, com.colorblack.elegantgreen, com.colorblack.wetypeskinswitcher.relaxin
-Filename: ./debs/微信输入法皮肤切换器-_0.1.17_rootless.deb
-Size: 15287876
-MD5sum: c99dd2a931f764fe7821500596ea74d3
-SHA1: 884cf844ef60811629b7cddd1d65408251aca415
-SHA256: 32bf1a75477f61e350752423cf99961fa7d696b1c4b2486881a7bac19ab7ec63
+Filename: ./debs/微信输入法皮肤切换器-_0.1.16_roothide.deb
+Size: 15278552
+MD5sum: 1dd0b001e98b8a06d86a061703e46738
+SHA1: f9e6a67101b340846b531a7992dff2d75d0a05cb
+SHA256: 5c493c891890050c5be0b149e70a5dfc2357c5e6fd3a24c518b484e5b13ea129
 Section: 输入法皮肤
 Description: 微信输入法皮肤切换器，暂时5款，2款免费（免费单独下载其他包即可）3款收费，后期不定期更新。QQ群：205928931
 Author: 待配置
-Name: 微信输入法皮肤切换器（Rootless）
+Name: 微信输入法皮肤切换器（RootHide）
 
 Package: com.colorblack.wetypeskinswitcher
 Version: 0.1.17
@@ -497,6 +520,23 @@ Section: 输入法皮肤
 Description: 微信输入法皮肤切换器，暂时5款，2款免费（免费单独下载其他包即可）3款收费，后期不定期更新。QQ群：205928931
 Author: 待配置
 Name: 微信输入法皮肤切换器（RootHide）
+
+Package: com.colorblack.wetypeskinswitcher
+Version: 0.1.17
+Architecture: iphoneos-arm64
+Maintainer: colorblack
+Installed-Size: 23128
+Depends: mobilesubstrate, firmware (>= 15.1), firmware (<< 17.0)
+Conflicts: com.colorblack.wetypematerialglass, com.colorblack.wetypecolorgoogle, com.colorblack.wetypetypewriter, com.colorblack.elegantgreen, com.colorblack.wetypeskinswitcher.relaxin
+Filename: ./debs/微信输入法皮肤切换器-_0.1.17_rootless.deb
+Size: 15287876
+MD5sum: c99dd2a931f764fe7821500596ea74d3
+SHA1: 884cf844ef60811629b7cddd1d65408251aca415
+SHA256: 32bf1a75477f61e350752423cf99961fa7d696b1c4b2486881a7bac19ab7ec63
+Section: 输入法皮肤
+Description: 微信输入法皮肤切换器，暂时5款，2款免费（免费单独下载其他包即可）3款收费，后期不定期更新。QQ群：205928931
+Author: 待配置
+Name: 微信输入法皮肤切换器（Rootless）
 
 Package: com.colorblack.wetypeskinswitcher.relaxin
 Version: 0.1.16
@@ -568,23 +608,6 @@ Name: wifi 锁屏不断连 roothide
 
 Package: com.example.wifileasekeeper
 Version: 1.0.11
-Architecture: iphoneos-arm64
-Maintainer: colorblack
-Installed-Size: 1060
-Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/wifi锁屏不断连_1.0.11_rootless.deb
-Size: 304784
-MD5sum: 466cc66dd47e80a7a9d5e354a7ba3607
-SHA1: e3246bf19ef3cd616ad7cf3ebf96cc9545bc9fab
-SHA256: 344194b327624144bfb7a9ec002ec4692da9d3076e48a0a8f5537f61e25190bd
-Section: 辅助工具
-Priority: optional
-Description: 仅为白名单 Wi-Fi 防休眠,锁屏8小时耗电4%左右,(本插件实际为解决 连安卓热点苹果锁屏会断开 wifi的痛点) QQ群 205928931
-Author: colorblack
-Name: wifi 锁屏不断连
-
-Package: com.example.wifileasekeeper
-Version: 1.0.11
 Architecture: iphoneos-arm64e
 Maintainer: colorblack
 Installed-Size: 1060
@@ -601,21 +624,21 @@ Author: colorblack
 Name: wifi 锁屏不断连 roothide
 
 Package: com.example.wifileasekeeper
-Version: 1.0.12
-Architecture: iphoneos-arm64e
+Version: 1.0.11
+Architecture: iphoneos-arm64
 Maintainer: colorblack
-Installed-Size: 1088
+Installed-Size: 1060
 Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/wifi锁屏不断连_1.0.12_RootHide.deb
-Size: 311098
-MD5sum: f14df90638b0d83c2d081f0e23aae599
-SHA1: 0a55bbf74d72c6e77b89e0e026cd831f6b2608f0
-SHA256: 2feece3fc0d56e43e93496a0f00574236938d1c6fd8fdaac3bfcc67f13b694c2
+Filename: ./debs/wifi锁屏不断连_1.0.11_rootless.deb
+Size: 304784
+MD5sum: 466cc66dd47e80a7a9d5e354a7ba3607
+SHA1: e3246bf19ef3cd616ad7cf3ebf96cc9545bc9fab
+SHA256: 344194b327624144bfb7a9ec002ec4692da9d3076e48a0a8f5537f61e25190bd
 Section: 辅助工具
 Priority: optional
 Description: 仅为白名单 Wi-Fi 防休眠,锁屏8小时耗电4%左右,(本插件实际为解决 连安卓热点苹果锁屏会断开 wifi的痛点) QQ群 205928931
 Author: colorblack
-Name: wifi 锁屏不断连 roothide
+Name: wifi 锁屏不断连
 
 Package: com.example.wifileasekeeper
 Version: 1.0.12
@@ -633,6 +656,23 @@ Priority: optional
 Description: 仅为白名单 Wi-Fi 防休眠,锁屏8小时耗电4%左右,(本插件实际为解决 连安卓热点苹果锁屏会断开 wifi的痛点) QQ群 205928931
 Author: colorblack
 Name: wifi 锁屏不断连
+
+Package: com.example.wifileasekeeper
+Version: 1.0.12
+Architecture: iphoneos-arm64e
+Maintainer: colorblack
+Installed-Size: 1088
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/wifi锁屏不断连_1.0.12_RootHide.deb
+Size: 311098
+MD5sum: f14df90638b0d83c2d081f0e23aae599
+SHA1: 0a55bbf74d72c6e77b89e0e026cd831f6b2608f0
+SHA256: 2feece3fc0d56e43e93496a0f00574236938d1c6fd8fdaac3bfcc67f13b694c2
+Section: 辅助工具
+Priority: optional
+Description: 仅为白名单 Wi-Fi 防休眠,锁屏8小时耗电4%左右,(本插件实际为解决 连安卓热点苹果锁屏会断开 wifi的痛点) QQ群 205928931
+Author: colorblack
+Name: wifi 锁屏不断连 roothide
 
 Package: com.necromancy.tweak
 Version: 1.2.6
